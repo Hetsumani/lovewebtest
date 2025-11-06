@@ -35,7 +35,7 @@ function love.conf(t)
   t.audio.mic             = product_config["AUDIO_MIC"]
   t.audio.mixwithsystem   = false
 
-  t.window.title          = product_config["PRODUCT_NAME"]
+  t.window.title          = product_config["10 Minute Flap"]
   t.window.icon           = nil
   t.window.width          = 1920
   t.window.height         = 1080
